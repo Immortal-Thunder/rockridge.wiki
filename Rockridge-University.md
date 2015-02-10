@@ -2,7 +2,7 @@
 
 For most individuals, the world of finance feels almost impossible to understand because of the complexity and mystery surrounding so much of it. The sheer volume of information, and misinformation, makes it even more intimidating to try to understand. We are going to change that.
 
-The goal for University of Prosperence is to provide a library of resources, that are freely available to everyone, to help bring clarity and understanding to the more complex elements of the financial world. While this will primarily serve as a place to host and organize a series of interactive and dynamic self-learning presentations, this will include a library of external resources of varying degrees of complexity.
+The goal for Rockridge University is to provide a library of resources, that are freely available to everyone, to help bring clarity and understanding to the more complex elements of the financial world. While this will primarily serve as a place to host and organize a series of interactive and dynamic self-learning presentations, this will include a library of external resources of varying degrees of complexity.
 
 ## Interactive Learning Presentations
 
